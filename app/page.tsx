@@ -119,7 +119,7 @@ const scenes: Scene[] = [
     eyebrow: "A little taste of home",
     title: "Moong dal halwa & besan laddoo.",
     body: "On 16 February, around 7:30 PM, I came to pick up the moong dal halwa and besan laddoo you had made.",
-    detail: "And Mumma tasted something you had made for the very first time. It was such a small moment, Gauri, but it meant so much. ❤️🙈",
+    detail: "And Mumma tasted something you had made for the very first time. It was such a small moment, Gauri, but it meant so much. ❤️🙈 And you know what? I hope we get to make a thousand more little memories like this. This isn't the end of our story — it's only the beginning. ❤️",
     symbol: "✧",
     mood: "warm",
   },
@@ -187,7 +187,7 @@ export default function Home() {
             <div className="scene-bottom">
               <button className="back-button" onClick={previous}><ArrowLeft size={16} /> Back</button>
               <div className="progress-wrap"><div className="progress-track"><span style={{ width: `${progress}%` }} /></div><span>{index + 1} / {scenes.length}</span></div>
-              <button className="next-button" onClick={next} disabled={index === scenes.length - 1}>{index === scenes.length - 1 ? "The end" : <>Next <ArrowRight size={16} /></>}</button>
+              <button className="next-button" onClick={next} disabled={index === scenes.length - 1}>{index === scenes.length - 1 ? "More memories await" : <>Next <ArrowRight size={16} /></>}</button>
             </div>
             <button className="contents-button" onClick={() => setShowContents((v) => !v)}><Sparkles size={14} /> Chapters</button>
             {showContents && <div className="contents-panel"><div className="contents-head">Our little timeline <button onClick={() => setShowContents(false)}>×</button></div>{scenes.map((scene, i) => <button key={scene.date} className={i === index ? "contents-active" : ""} onClick={() => { setIndex(i); setShowContents(false); }}><span>{String(i + 1).padStart(2, "0")}</span>{scene.title}</button>)}</div>}
