@@ -160,20 +160,23 @@ export default function Home() {
             <motion.div className="cover-heart" animate={{ y: [0, -8, 0], scale: [1, 1.035, 1] }} transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}>
               <Heart fill="currentColor" strokeWidth={0} size={27} />
             </motion.div>
-            <p className="eyebrow">GAURI, DIL SE SIRF TUMHARE LIYE</p>
+            <p className="eyebrow">EK CHHOTI SI JOURNAL · SIRF TUMHARE LIYE</p>
             <h1>Tumhare liye,<br /><em>meri Gauri.</em></h1>
             <p className="cover-copy">Yahan tak laane wala har chhota sa moment<br className="desktop-break" /> humari story mein hamesha rahega.</p>
             <div className="cover-names">Shivam <span>♥</span> Gauri</div>
+            <p className="cover-signature">mere dil se, tumhare liye</p>
             <button className="begin-button" onClick={next}>Chalo, apni yaadein phir se jeete hain <ArrowRight size={16} /></button>
             <p className="cover-foot">DECEMBER 2025 — FEBRUARY 2026</p>
             <div className="sparkle sparkle-one">✦</div><div className="sparkle sparkle-two">✧</div><div className="sparkle sparkle-three">✦</div>
           </motion.section>
         ) : (
           <motion.section className={`scene scene-${current?.mood}`} key={index} initial={{ opacity: 0, x: 34, rotateY: -4 }} animate={{ opacity: 1, x: 0, rotateY: 0 }} exit={{ opacity: 0, x: -24, rotateY: 3 }} transition={{ duration: .48, ease: [0.22, 1, 0.36, 1] }}>
-            <div className="scene-topline"><span>CHAPTER {String(index + 1).padStart(2, "0")}</span><span>{current?.date}</span></div>
+            <div className="scene-topline"><span>OUR LITTLE JOURNAL · PAGE {String(index + 1).padStart(2, "0")}</span><span>{current?.date}</span></div>
             <div className="scene-art" aria-hidden="true">
               <div className="art-halo" />
               <div className="art-symbol">{current?.symbol}</div>
+              <span className="art-index">MEMORY No. {String(index + 1).padStart(2, "0")}</span>
+              <span className="art-flower art-flower-left">✿</span><span className="art-flower art-flower-right">❀</span>
               {Array.from({ length: 9 }).map((_, i) => <i key={i} className={`scene-star star-${i + 1}`}>✦</i>)}
               {current?.mood === "shivratri" && <div className="temple-glow"><span>ॐ</span></div>}
               {current?.mood === "valentine" && <div className="valentine-orbit">♡</div>}
@@ -185,11 +188,11 @@ export default function Home() {
               <p className="scene-detail">{current?.detail}</p>
             </div>
             <div className="scene-bottom">
-              <button className="back-button" onClick={previous}><ArrowLeft size={16} /> Back</button>
+              <button className="back-button" onClick={previous}><ArrowLeft size={16} /> Pichhla page</button>
               <div className="progress-wrap"><div className="progress-track"><span style={{ width: `${progress}%` }} /></div><span>{index + 1} / {scenes.length}</span></div>
-              <button className="next-button" onClick={next} disabled={index === scenes.length - 1}>{index === scenes.length - 1 ? "More memories await" : <>Next <ArrowRight size={16} /></>}</button>
+              <button className="next-button" onClick={next} disabled={index === scenes.length - 1}>{index === scenes.length - 1 ? "More memories await" : <>Agla page <ArrowRight size={16} /></>}</button>
             </div>
-            <button className="contents-button" onClick={() => setShowContents((v) => !v)}><Sparkles size={14} /> Chapters</button>
+            <button className="contents-button" onClick={() => setShowContents((v) => !v)}><Sparkles size={14} /> Yaadon ka index</button>
             {showContents && <div className="contents-panel"><div className="contents-head">Humari yaadon ka safar <button onClick={() => setShowContents(false)}>×</button></div>{scenes.map((scene, i) => <button key={scene.date} className={i === index ? "contents-active" : ""} onClick={() => { setIndex(i); setShowContents(false); }}><span>{String(i + 1).padStart(2, "0")}</span>{scene.title}</button>)}</div>}
           </motion.section>
         )}
