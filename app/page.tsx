@@ -160,11 +160,11 @@ export default function Home() {
             <motion.div className="cover-heart" animate={{ y: [0, -8, 0], scale: [1, 1.035, 1] }} transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}>
               <Heart fill="currentColor" strokeWidth={0} size={27} />
             </motion.div>
-            <p className="eyebrow">A STORY WRITTEN IN LITTLE MOMENTS</p>
-            <h1>It started with<br /><em>a hello.</em></h1>
-            <p className="cover-copy">And somehow, every little moment after that<br className="desktop-break" /> became a favourite memory.</p>
+            <p className="eyebrow">FOR GAURI, WITH ALL MY LOVE</p>
+            <h1>For you,<br /><em>my Gauri.</em></h1>
+            <p className="cover-copy">Every little moment that brought us here<br className="desktop-break" /> deserves a place in our story.</p>
             <div className="cover-names">Shivam <span>♥</span> Gauri</div>
-            <button className="begin-button" onClick={next}>Open our story <ArrowRight size={16} /></button>
+            <button className="begin-button" onClick={next}>Come, relive us <ArrowRight size={16} /></button>
             <p className="cover-foot">DECEMBER 2025 — FEBRUARY 2026</p>
             <div className="sparkle sparkle-one">✦</div><div className="sparkle sparkle-two">✧</div><div className="sparkle sparkle-three">✦</div>
           </motion.section>
