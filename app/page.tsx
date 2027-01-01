@@ -17,109 +17,109 @@ type Scene = {
 const scenes: Scene[] = [
   {
     date: "07 DECEMBER 2025",
-    eyebrow: "The first little beginning",
-    title: "Gauri, this is where it all began.",
-    body: "Gauri, on 7 December 2025, I registered on Shaadi.com. I had no idea then that this one small step would eventually bring you into my life.",
-    detail: "If only I knew that day what a beautiful story was waiting for me. ❤️",
+    eyebrow: "Jahan se humari story shuru hui",
+    title: "Gauri, yaad hai humari shuruaat?",
+    body: "7 December 2025 ko maine Shaadi.com par register kiya tha. Tab bilkul nahi pata tha ki yahin se meri life mein tum aane wali ho, Gauri.",
+    detail: "Kaash us din mujhe pata hota ki ek hello meri zindagi ki itni pyaari story shuru karne wala hai. ❤️",
     symbol: "✉",
     mood: "intro",
   },
   {
     date: "08 — 09 DECEMBER 2025",
-    eyebrow: "A message, then a conversation",
-    title: "And then, we just kept talking.",
-    body: "You had sent me a hello on the 8th, but I couldn’t see it because I didn’t have premium. The next day, I got premium and finally saw your message. We started talking at 10:30 at night… and Gauri, we kept talking till 12:50 AM!",
-    detail: "I still smile thinking about that first conversation. It felt like we already had so much to tell each other. 😅❤️",
+    eyebrow: "Ek hello… aur phir lambi baatein",
+    title: "Aur phir humari baatein ruk hi nahi rahi thi.",
+    body: "Tumne 8 December ko mujhe hello bheja tha, lekin mere paas premium nahi tha, isliye main tumhara message dekh nahi paaya. 9 December ko premium liya aur tumhara hello dekha. Phir raat 10:30 baje humari baat shuru hui… aur pata hi nahi chala kab 12:50 baj gaye!",
+    detail: "Aaj bhi woh pehli conversation yaad karke smile aa jaati hai. Itni saari baatein thi humare paas… aur itni jaldi time nikal gaya. 😅❤️",
     symbol: "☾",
     mood: "night",
   },
   {
     date: "10 — 12 DECEMBER 2025",
-    eyebrow: "Finding another way",
-    title: "I found another way to reach you.",
-    body: "Remember, Gauri? I sent you an Instagram request from my mother’s ID. You didn’t accept it at first, so I sent it again on the 11th. And finally, on the 12th, you accepted it.",
-    detail: "That little “accepted” made me happy. One more way to be a part of your day. ❤️",
+    eyebrow: "Tum tak pahunchne ka ek aur raasta",
+    title: "Maine tumse connect hone ka ek aur tareeka dhoond liya.",
+    body: "Yaad hai Gauri? Maine mummy ki Instagram ID se tumhe request bheji thi. Pehli baar tumne accept nahi ki, toh 11 December ko dobara bheji. Aur finally 12 December ko tumne request accept kar li!",
+    detail: "Tumhari request accept hote hi mujhe kitni khushi hui thi! Ab tumse baat karne ka ek aur raasta mil gaya tha. ❤️",
     symbol: "♡",
     mood: "rose",
   },
   {
     date: "08 JANUARY 2026",
-    eyebrow: "A birthday to remember",
-    title: "Your birthday, and my first wish to you.",
-    body: "On 8 January, I got to wish you happy birthday for the very first time.",
-    detail: "I hope my wish brought even a little extra smile to your special day. 🙈❤️",
+    eyebrow: "Tumhara birthday, meri pehli wish",
+    title: "Tumhara birthday… aur tumhe meri pehli birthday wish.",
+    body: "8 January ko pehli baar mujhe tumhe birthday wish karne ka mauka mila.",
+    detail: "Pata nahi meri wish se tum kitna smile ki hogi, par tumhare special day ka hissa bankar mujhe bahut achha laga tha. 🙈❤️",
     symbol: "✧",
     mood: "birthday",
   },
   {
     date: "09 JANUARY 2026",
-    eyebrow: "From messages to memories",
-    title: "The first time I saw you in person.",
-    body: "On 9 January, we finally met for the first time. Rakhi di was there too. After all those messages, I was finally meeting you face to face, Gauri.",
-    detail: "That day, you became more than a name and a chat on my phone. You were right there in front of me. ❤️",
+    eyebrow: "Chats se real-life memories tak",
+    title: "Pehli baar tumse saamne mulaqat.",
+    body: "9 January ko hum finally pehli baar mile. Rakhi di bhi saath thi. Itni saari chats ke baad, Gauri, finally tum mere saamne thi.",
+    detail: "Us din tum sirf phone par ek naam ya chat nahi thi… tum mere saamne thi. Humari story ab screen se nikal kar real life mein aa gayi thi. ❤️",
     symbol: "✿",
     mood: "rose",
   },
   {
     date: "11 — 18 JANUARY 2026",
-    eyebrow: "A feeling becoming a decision",
-    title: "The day I told you what was in my heart.",
-    body: "On 11 January, I finally said it clearly: “I am interested. Aap family mein bata dijiye.” Our families met on the 16th. And on the 18th, we said yes to my parents and asked them to take things forward.",
-    detail: "Gauri, that was when our little story started becoming a forever kind of story. ❤️",
+    eyebrow: "Dil ki baat kehne ka din",
+    title: "Jab maine tumse apne dil ki baat kahi.",
+    body: "11 January ko maine tumse clearly keh diya: “I am interested. Aap family mein bata dijiye.” 16 January ko humari families mili, aur 18 January ko humne apne ghar par haan keh di aur baat aage badhane ko kaha.",
+    detail: "Gauri, us waqt shayad hum dono ko ehsaas ho raha tha ki humari chhoti si story ab ek naye aur beautiful mod par aa gayi hai. ❤️",
     symbol: "♡",
     mood: "warm",
   },
   {
     date: "26 — 28 JANUARY 2026",
-    eyebrow: "The promise",
-    title: "And then came our roka. ❤️",
-    body: "On 26 January, my family came to meet you, and we all said yes. There were sweets, smiles and so much happiness. Then, on 28 January, we got rokafied!",
-    detail: "I still remember our first couple dance, the rose bouquet, and the Radha-Krishna idol I gave you. I want to keep every little detail of that day close to my heart. ❤️",
+    eyebrow: "Humare rishte ki pehli celebration",
+    title: "Aur phir aa gaya humara roka. ❤️",
+    body: "26 January ko meri family tumse milne aayi aur sabne haan keh di. Mithai, smiles aur ghar mein khushiyon ka mahaul tha. Phir 28 January ko humara roka ho gaya!",
+    detail: "Humara first couple dance, rose bouquet aur woh Radha-Krishna ki murti jo maine tumhe gift ki thi… sab yaad hai mujhe. Gauri, us din ki har chhoti memory mere dil ke bahut kareeb hai. ❤️",
     symbol: "❋",
     mood: "gold",
   },
   {
     date: "07 FEBRUARY 2026",
-    eyebrow: "A bouquet, a drive, a little more us",
-    title: "I came to your office with flowers.",
-    body: "On 7 February, I came to your office with a rose bouquet. Then we went to Bikanervala and had our first drive together. I also dropped you at the chowki for the first time.",
-    detail: "A bouquet, Bikanervala and our first drive. Gauri, I loved getting to spend that day with you. 🙈❤️",
+    eyebrow: "Flowers, Bikanervala aur humari first drive",
+    title: "Main tumhare office aaya tha flowers lekar.",
+    body: "7 February ko main tumhare office rose bouquet lekar aaya tha. Phir hum Bikanervala gaye aur humari first drive hui. Usi din maine tumhe pehli baar chowki par drop bhi kiya tha.",
+    detail: "Rose bouquet, Bikanervala aur humari first drive… Gauri, tumhare saath woh din spend karke mujhe bahut achha laga tha. 🙈❤️",
     symbol: "❀",
     mood: "rose",
   },
   {
     date: "09 FEBRUARY 2026",
-    eyebrow: "The day we bunked",
-    title: "Poha, plans… and our first kiss.",
-    body: "I remember you making poha for me. I came to pick it up, but somehow we ended up bunking the office and going to EOD Masti Zone instead!",
-    detail: "And that day gave us so many firsts — our first kiss, first chocolate, first hug and first smooch. How could I ever forget 9 February? ❤️",
+    eyebrow: "Jis din office bunk kar liya",
+    title: "Poha lene aaya tha… aur kitni saari first memories ban gayi. ❤️",
+    body: "Tumne mere liye poha banaya tha aur main woh lene aaya tha. Lekin phir humne office bunk kar diya aur seedhe EOD Masti Zone pahunch gaye! Plan kuch aur tha, par din kuch aur hi special ban gaya.",
+    detail: "Us din humari kitni saari firsts hui — first kiss, first chocolate, first hug aur first smooch. Gauri, 9 February main kabhi nahi bhool sakta. ❤️",
     symbol: "♥",
     mood: "blush",
   },
   {
     date: "14 FEBRUARY 2026",
-    eyebrow: "Our first Valentine's Day",
-    title: "Together, till 8 PM.",
-    body: "I came to Pilkhuwa to pick you up. We had Mumma’s tahari together for the first time, and I even ate the laddoo. I gave you gifts and dresses, and you wore a dress of my choice for the first time. That made me so happy, Gauri.",
-    detail: "Then came Shipra Mall, Ayushi di’s tower and our long drive. We were together till 8 PM. Our very first Valentine’s Day — I wish I could relive it with you. ❤️😘",
+    eyebrow: "Humara pehla Valentine's Day",
+    title: "Valentine's Day par poora din saath.",
+    body: "14 February ko main tumhe pick karne Pilkhuwa aaya tha. Humne pehli baar saath mein Mumma ke haath ki tahari khai, aur maine laddoo bhi khaya. Maine tumhe gifts aur dresses diye, aur tumne pehli baar meri pasand ki dress pehni. Gauri, tumhe us dress mein dekhkar main bahut khush hua tha.",
+    detail: "Phir Shipra Mall, Ayushi di ka tower aur humari long drive. Hum 8 baje tak saath the. Humara first Valentine's Day tha… sach kahun toh main woh din tumhare saath dobara jeena chahta hoon. ❤️😘",
     symbol: "♡",
     mood: "valentine",
   },
   {
     date: "15 FEBRUARY 2026",
-    eyebrow: "A prayer, together",
-    title: "Our first Mahashivratri.",
-    body: "On 15 February, we went to Sabli Mahadev for Mahashivratri. Our first pujan as a couple. I still remember the dhoti, chundri and rudraksha mala — and how special it felt to pray together.",
-    detail: "I gifted you bangles that day. Gauri, that memory will always feel wrapped in blessings to me. ❤️🥹",
+    eyebrow: "Saath mein pehli baar Mahashivratri",
+    title: "Humari pehli Mahashivratri.",
+    body: "15 February ko hum Mahashivratri par Sabli Mahadev gaye the. Couple ke roop mein humara pehla pujan tha. Dhoti, chundri aur rudraksha mala… sab kuch kitna special lag raha tha. Tumhare saath Bhagwan ke saamne prarthana karna mere liye bahut special tha.",
+    detail: "Us din maine tumhe bangles gift ki thi. Gauri, tumhare saath woh din mere liye blessings aur pyaari memories se bhara hua hai. ❤️🥹",
     symbol: "ॐ",
     mood: "shivratri",
   },
   {
     date: "16 FEBRUARY 2026",
-    eyebrow: "A little taste of home",
-    title: "Moong dal halwa & besan laddoo.",
-    body: "On 16 February, around 7:30 PM, I came to pick up the moong dal halwa and besan laddoo you had made.",
-    detail: "And Mumma tasted something you had made for the very first time. It was such a small moment, Gauri, but it meant so much. ❤️🙈 And you know what? I hope we get to make a thousand more little memories like this. This isn't the end of our story — it's only the beginning. ❤️",
+    eyebrow: "Tumhare haathon ki mithaas",
+    title: "Moong dal halwa aur besan laddoo.",
+    body: "16 February ko shaam lagbhag 7:30 baje main tumhare haath ka bana moong dal halwa aur besan laddoo lene aaya tha.",
+    detail: "Aur Mumma ne pehli baar tumhare haath se bani koi cheez taste ki thi. Chhoti si baat thi, Gauri, lekin mere liye bahut special thi. ❤️🙈 Bas aise hi tumhare saath hazaaron aur memories banani hain. Humari story yahin khatam nahi hoti… asli kahani toh ab shuru hui hai. ❤️",
     symbol: "✧",
     mood: "warm",
   },
@@ -145,7 +145,7 @@ export default function Home() {
           <span className="wordmark-heart">♥</span> a little more us
         </a>
         <div className="top-actions">
-          <span className="private-note"><span /> our little corner</span>
+          <span className="private-note"><span /> humari chhoti si duniya</span>
           <button className="sound-button" onClick={() => setSoundOn((v) => !v)} aria-label={soundOn ? "Turn sound off" : "Turn sound on"}>
             {soundOn ? <Volume2 size={17} /> : <VolumeX size={17} />}
           </button>
@@ -160,11 +160,11 @@ export default function Home() {
             <motion.div className="cover-heart" animate={{ y: [0, -8, 0], scale: [1, 1.035, 1] }} transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}>
               <Heart fill="currentColor" strokeWidth={0} size={27} />
             </motion.div>
-            <p className="eyebrow">FOR GAURI, WITH ALL MY LOVE</p>
-            <h1>For you,<br /><em>my Gauri.</em></h1>
-            <p className="cover-copy">Every little moment that brought us here<br className="desktop-break" /> deserves a place in our story.</p>
+            <p className="eyebrow">GAURI, DIL SE SIRF TUMHARE LIYE</p>
+            <h1>Tumhare liye,<br /><em>meri Gauri.</em></h1>
+            <p className="cover-copy">Yahan tak laane wala har chhota sa moment<br className="desktop-break" /> humari story mein hamesha rahega.</p>
             <div className="cover-names">Shivam <span>♥</span> Gauri</div>
-            <button className="begin-button" onClick={next}>Come, relive us <ArrowRight size={16} /></button>
+            <button className="begin-button" onClick={next}>Chalo, apni yaadein phir se jeete hain <ArrowRight size={16} /></button>
             <p className="cover-foot">DECEMBER 2025 — FEBRUARY 2026</p>
             <div className="sparkle sparkle-one">✦</div><div className="sparkle sparkle-two">✧</div><div className="sparkle sparkle-three">✦</div>
           </motion.section>
@@ -190,11 +190,11 @@ export default function Home() {
               <button className="next-button" onClick={next} disabled={index === scenes.length - 1}>{index === scenes.length - 1 ? "More memories await" : <>Next <ArrowRight size={16} /></>}</button>
             </div>
             <button className="contents-button" onClick={() => setShowContents((v) => !v)}><Sparkles size={14} /> Chapters</button>
-            {showContents && <div className="contents-panel"><div className="contents-head">Our little timeline <button onClick={() => setShowContents(false)}>×</button></div>{scenes.map((scene, i) => <button key={scene.date} className={i === index ? "contents-active" : ""} onClick={() => { setIndex(i); setShowContents(false); }}><span>{String(i + 1).padStart(2, "0")}</span>{scene.title}</button>)}</div>}
+            {showContents && <div className="contents-panel"><div className="contents-head">Humari yaadon ka safar <button onClick={() => setShowContents(false)}>×</button></div>{scenes.map((scene, i) => <button key={scene.date} className={i === index ? "contents-active" : ""} onClick={() => { setIndex(i); setShowContents(false); }}><span>{String(i + 1).padStart(2, "0")}</span>{scene.title}</button>)}</div>}
           </motion.section>
         )}
       </AnimatePresence>
-      <footer className="footer"><span>MADE WITH LOVE, ONE MEMORY AT A TIME</span><span>♥</span></footer>
+      <footer className="footer"><span>HAR MEMORY MEIN BASA HAI MERA PYAAR</span><span>♥</span></footer>
     </main>
   );
 }
