@@ -218,20 +218,6 @@
       50% { transform: translateY(-6px); }
     }
     .float-slow { animation: floatSlow 3.2s ease-in-out infinite; }
-  
-    /* Mobile-first compact story sections: preserve readable type and all story text. */
-    .story-sections { display: grid; gap: 0.35rem; }
-    .story-segment { overflow-wrap: anywhere; }
-    @media (max-width: 640px) {
-      #bookSpread > div { min-width: 0; }
-      #bookSpread .story-segment { line-height: 1.65; padding: 0.55rem 0.7rem; margin-bottom: 0.35rem; }
-      #bookSpread .flip-card { min-height: 0; }
-      #bookSpread .flip-face.polaroid { padding: 0.65rem; padding-bottom: 0.9rem; }
-      #bookSpread .flip-face.polaroid .relative.w-full { height: 10rem; }
-      #bookSpread .flip-back { padding: 1rem; }
-      #bookSpread .washi { opacity: 0.55; }
-    }
-
   </style>
 </head>
 <body class="paper-grain relative min-h-screen flex flex-col">
@@ -1233,18 +1219,9 @@
                 ${escapeHtml(m.title)}
               </h2>
 
-              <div class="story-sections mt-4" aria-label="Story details">
-                ${(() => {
-                  const sentences = String(m.story || "").trim().split(/(?<=[.!?।])\s+/);
-                  const groups = [];
-                  for (let i = 0; i < sentences.length; i += 2) groups.push(sentences.slice(i, i + 2).join(" "));
-                  return groups.map((part, index) => `
-                    <p class="story-segment text-sm sm:text-[15px] text-[#4e3034] leading-7 bg-[#fffbf5]/80 rounded-xl px-3 py-2.5 mb-2 border border-[#eadfd2]/70">
-                      ${escapeHtml(part).replace(/\n/g, "<br/>")}
-                    </p>
-                  `).join("");
-                })()}
-              </div>
+              <p class="mt-4 text-sm sm:text-[15px] text-[#4e3034] leading-7 bg-[#fffbf5]/80 rounded-xl p-1">
+                ${escapeHtml(m.story).replace(/\n/g, "<br/>")}
+              </p>
 
               <div class="flex flex-wrap gap-2 mt-5">
                 ${(m.tags || []).map(t => `
