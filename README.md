@@ -1,12 +1,12 @@
-# A Little More Us ❤️
+# Our Love Story ❤️
 
-A private, mobile-first interactive story for Shivam and Gauri.
+A mobile-first scrapbook timeline for Shivam and Gauri — six pages (visual + story per memory) with horizontal swipe navigation, matching the floral phone mockup.
 
 ## Stack
 - Next.js App Router
 - React + TypeScript
-- Framer Motion
-- CSS animations with reduced-motion support
+- Framer Motion (page transitions + swipe)
+- Custom CSS (scrapbook aesthetic, reduced-motion support)
 
 ## Run locally
 ```bash
@@ -14,10 +14,11 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:3000.
+Open http://localhost:3000 for the main experience. `/wireframe` keeps an earlier layout iteration. `/scrapbook.html` is a legacy static version.
+
+## Navigation
+- Swipe left/right on the card, use the footer arrows, or keyboard ← →.
+- Each memory: **visual** page then **story** page (6 pages total for 3 memories).
 
 ## Notes
-- Story scenes are intentionally tap-controlled: no autoplay.
-- The chapter drawer lets you jump between memories.
-- Audio control is a visual placeholder for a future optional soundtrack.
-- Before sharing the site, make the GitHub repository private and add real authentication/deployment protection. A private GitHub repository does not automatically make a deployed website private.
+- Before sharing publicly, use a private deploy (e.g. Grok Build app or Vercel with access control). A private GitHub repo does not hide a public deployment.

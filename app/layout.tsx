@@ -1,10 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import "./phone.css";
 
 export const metadata: Metadata = {
-  title: "A Little More Us",
-  description: "A little collection of the moments that became our forever.",
-  applicationName: "A Little More Us",
+  title: "Our Love Story",
+  description: "A scrapbook timeline of Shivam & Gauri — swipe through our memories.",
+  applicationName: "Our Love Story",
   appleWebApp: { capable: true, statusBarStyle: "black-translucent", title: "Our Story" },
 };
 
@@ -12,7 +13,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 1,
-  themeColor: "#17111b",
+  themeColor: "#f8eee5",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
