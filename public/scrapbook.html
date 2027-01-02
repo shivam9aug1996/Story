@@ -220,7 +220,8 @@
     .float-slow { animation: floatSlow 3.2s ease-in-out infinite; }
 
     /* Mobile: keep the scrapbook within the viewport and page horizontally. */
-    @media (max-width: 640px) {
+    @media (min-width: 641px) { .mobile-story-pages { display: none !important; } }
+    @media (max-width: 640px) { .desktop-story-copy { display: none !important; }
       html, body { height: 100%; min-height: 0; overflow: hidden; }
       body { height: 100dvh; min-height: 0; }
       #embedTopSpacer { display: none; }
@@ -1257,6 +1258,7 @@
                 ${escapeHtml(m.title)}
               </h2>
 
+              <p id="desktopStoryCopy" class="desktop-story-copy mt-4 text-sm sm:text-[15px] text-[#4e3034] leading-7 bg-[#fffbf5]/80 rounded-xl p-1">${escapeHtml(m.story).replace(/\n/g, "<br/>")}</p>
               <div class="mobile-story-pages mt-4 bg-[#fffbf5]/80 rounded-xl p-1">
                 <p id="mobileStoryCopy" class="mobile-story-copy text-sm sm:text-[15px] text-[#4e3034] leading-7"></p>
                 <div class="mobile-story-nav hidden items-center justify-between gap-2 mt-3 pt-2 border-t border-[#ead9cb]">
