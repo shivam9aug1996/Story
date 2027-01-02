@@ -116,7 +116,7 @@ export default function WireframePage() {
                     <span className="illustration-spark spark-one">✳</span>
                     <span className="illustration-spark spark-two">✧</span>
                     <span className="illustration-spark spark-three">✳</span>
-                    <div className="illustration-symbol"><Icon strokeWidth={1.15} /></div>{memoryIndex===0 && <div className="illustration-props"><Coffee/><span>Shaadi.com</span></div>}{memoryIndex===1 && <div className="illustration-props envelope"><Heart fill="currentColor"/></div>}{memoryIndex===2 && <div className="illustration-props phone"><MessageCircle/><span>Hi! 👋</span><span>Hello! 😊</span></div>}
+                    <div className="illustration-symbol"><Icon strokeWidth={1.15} /></div>{memoryIndex===0 && <><div className="scene-one-plant plant-left"><i/><i/><i/><i/><i/></div><div className="scene-one-desk"><div className="scene-one-laptop"><div className="scene-one-screen"><Heart size={15} fill="currentColor"/><b>Shaadi.com</b></div><div className="scene-one-keyboard"/></div><div className="scene-one-books"><i/><i/><i/></div><div className="scene-one-cup"><Coffee size={21}/><Heart size={10} fill="currentColor"/></div></div><div className="scene-one-plant plant-right"><i/><i/><i/><i/></div></>}{memoryIndex===1 && <div className="illustration-props envelope"><Heart fill="currentColor"/></div>}{memoryIndex===2 && <div className="illustration-props phone"><MessageCircle/><span>Hi! 👋</span><span>Hello! 😊</span></div>}
                     <div className="illustration-number">{memory.symbol}</div>
                     <span className="illustration-caption">{memory.artLabel}</span>
                   </div>
