@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Dancing+Script:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
 :root{--paper:#f8f1e7;--paper-deep:#eee2d2;--ink:#493b37;--muted:#89766d;--rose:#c98791;--rose-deep:#a96372;--gold:#b99a66;--line:#dfd1c0;--bg:#e9dfd2}
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%;background:var(--bg)}

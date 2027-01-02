@@ -17,9 +17,6 @@ import {
   Laptop,
   Mail,
   MessageCircle,
-  Signal,
-  Wifi,
-  BatteryMedium,
   type LucideProps,
 } from "lucide-react";
 
@@ -34,7 +31,7 @@ const memories = [
     heading: "The beginning of our story…",
     story:
       "7 December 2025 ko maine Shaadi.com par register kiya tha. Tab nahi pata tha ki yeh chhota sa step mujhe meri zindagi ke sabse special person — tum, Gauri — tak le aayega.",
-    note: "The first step towards each other ♡",
+    note: "The first step towards each other",
     icon: Laptop,
     artLabel: "SHAADI.COM",
     accent: "rose",
@@ -127,15 +124,6 @@ export default function Home() {
         role="application"
         aria-label="Our Love Story"
       >
-        <div className="phone-status" aria-hidden>
-          <span className="phone-time">9:41</span>
-          <span className="phone-status-icons">
-            <Signal size={14} strokeWidth={2.2} />
-            <Wifi size={14} strokeWidth={2.2} />
-            <BatteryMedium size={16} strokeWidth={2} />
-          </span>
-        </div>
-
         <header className="phone-header">
           <button
             type="button"
@@ -152,21 +140,24 @@ export default function Home() {
             key={`heading-${memoryIndex}`}
           >
             <h1 className="phone-title">
-              Our Love Story <Heart size={16} fill="currentColor" className="phone-title-heart" />
+              Our Love Story
+              <Heart size={15} className="phone-title-heart" strokeWidth={2} />
             </h1>
             <div className="phone-progress" aria-label={`Page ${page + 1} of ${TOTAL_PAGES}`}>
-              {Array.from({ length: TOTAL_PAGES }, (_, i) => (
-                <span
-                  key={i}
-                  className={
-                    i === page
-                      ? "phone-progress-dot current"
-                      : i < page
-                        ? "phone-progress-dot done"
-                        : "phone-progress-dot"
-                  }
-                />
-              ))}
+              <div className="phone-progress-track">
+                {Array.from({ length: TOTAL_PAGES }, (_, i) => (
+                  <span
+                    key={i}
+                    className={
+                      i === page
+                        ? "phone-progress-dot current"
+                        : i < page
+                          ? "phone-progress-dot done"
+                          : "phone-progress-dot"
+                    }
+                  />
+                ))}
+              </div>
             </div>
           </motion.div>
           <span className="phone-header-spacer" aria-hidden />
@@ -220,11 +211,14 @@ export default function Home() {
                 ) : (
                   <div className="story-body story-body-visual">
                     <div className="memory-tape">Memory {String(memoryIndex + 1).padStart(2, "0")}</div>
+                    <h2 className="story-visual-title">{memory.title}</h2>
                     <div className={`art-panel scene-${memoryIndex}`}>
                       <div className="art-panel-glow" />
-                      <div className="illustration-symbol">
-                        <Icon strokeWidth={1.15} />
-                      </div>
+                      {memoryIndex !== 0 && (
+                        <div className="illustration-symbol">
+                          <Icon strokeWidth={1.15} />
+                        </div>
+                      )}
                       {memoryIndex === 0 && <MemoryOneIllustration />}
                       {memoryIndex === 1 && (
                         <div className="illustration-props envelope">
@@ -238,15 +232,16 @@ export default function Home() {
                           <span>Hello! 😊</span>
                         </div>
                       )}
-                      <span className="illustration-caption">{memory.artLabel}</span>
+                      {memoryIndex !== 0 && (
+                        <span className="illustration-caption">{memory.artLabel}</span>
+                      )}
                     </div>
-                    <h2 className="story-visual-title">{memory.title}</h2>
                     <p className="story-slide-date">
-                      <CalendarDays size={13} /> {memory.date}
+                      <CalendarDays size={13} strokeWidth={2} /> {memory.date}
                     </p>
-                    <p className="story-visual-tagline">{memory.heading}</p>
                     <p className="story-visual-caption">
-                      <Heart size={10} fill="currentColor" /> {memory.note}
+                      {memory.note.replace(/♡/g, "").trim()}
+                      <Heart size={14} className="caption-heart" strokeWidth={2} />
                     </p>
                   </div>
                 )}
@@ -279,9 +274,6 @@ export default function Home() {
           </button>
         </footer>
 
-        <p className="phone-swipe-hint" aria-hidden>
-          Swipe or use arrows to turn the page
-        </p>
       </motion.div>
     </main>
   );
