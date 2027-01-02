@@ -233,3 +233,25 @@ body{overscroll-behavior:none}
 .reading-copy{font-size:13px;line-height:1.42}
 .reading-copy p{margin-bottom:10px}
 }
+
+
+/* Memory 01 — illustrated laptop, books, coffee and botanical scrapbook details */
+.scene-0.illustration-frame{background:linear-gradient(160deg,#f8e9d9 0%,#fff7ec 60%,#ecd8c5 100%);overflow:hidden}
+.scene-0 .illustration-symbol{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);width:74%;height:74%;opacity:.08;color:#8e4a45}
+.scene-one-desk{position:absolute;z-index:4;left:8%;right:7%;bottom:13%;height:58%;display:flex;align-items:flex-end;justify-content:center}
+.scene-one-laptop{position:relative;width:67%;height:76%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;filter:drop-shadow(0 7px 5px #69483a28)}
+.scene-one-screen{width:100%;height:87%;border:5px solid #554847;border-bottom:7px solid #443a39;border-radius:9px 9px 4px 4px;background:linear-gradient(145deg,#fffdf8,#f5e9dc);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;color:#a63e3d;transform:perspective(300px) rotateX(2deg)}
+.scene-one-screen b{font-family:'Caveat',cursive;font-size:clamp(18px,3.2vw,27px);font-weight:700}
+.scene-one-keyboard{width:112%;height:10px;background:linear-gradient(#b6a49a,#74635d);clip-path:polygon(5% 0,95% 0,100% 100%,0 100%);border-radius:0 0 5px 5px}
+.scene-one-books{position:absolute;right:-3%;bottom:0;width:24%;height:37%;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;transform:rotate(-5deg)}
+.scene-one-books i{display:block;height:11px;border-radius:2px 4px 4px 2px;background:#b97870;border:1px solid #95675d;box-shadow:1px 2px 2px #6b4c3a25}
+.scene-one-books i:nth-child(2){background:#e6c8a7;width:90%;margin-left:5%}.scene-one-books i:nth-child(3){background:#8c7770;width:84%;margin-left:8%}
+.scene-one-cup{position:absolute;left:-1%;bottom:1%;width:39px;height:39px;border:2px solid #bd8f7d;border-radius:5px 5px 13px 13px;background:#fff8ed;color:#a84948;display:grid;place-items:center;box-shadow:0 4px 7px #6b4c3a20}
+.scene-one-cup:after{content:"";position:absolute;right:-9px;top:9px;width:9px;height:14px;border:2px solid #bd8f7d;border-left:0;border-radius:0 9px 9px 0}
+.scene-one-cup svg:last-child{position:absolute;width:10px;height:10px}
+.scene-one-plant{position:absolute;z-index:5;bottom:8%;width:23%;height:75%;pointer-events:none}
+.scene-one-plant.plant-left{left:1%}.scene-one-plant.plant-right{right:0;transform:scaleX(-1) rotate(-8deg);height:55%;width:17%}
+.scene-one-plant:before{content:"";position:absolute;left:48%;bottom:0;width:2px;height:90%;background:#81916a;transform:rotate(10deg);transform-origin:bottom}
+.scene-one-plant i{position:absolute;display:block;width:17px;height:30px;border-radius:100% 0 100% 0;background:linear-gradient(135deg,#a9b58a,#667e59);border:1px solid #72845f;transform:rotate(-32deg)}
+.scene-one-plant i:nth-child(1){left:15%;bottom:18%;transform:rotate(-52deg)}.scene-one-plant i:nth-child(2){left:48%;bottom:32%;transform:rotate(24deg)}.scene-one-plant i:nth-child(3){left:7%;bottom:48%;transform:rotate(-48deg)}.scene-one-plant i:nth-child(4){left:48%;bottom:64%;transform:rotate(28deg)}.scene-one-plant i:nth-child(5){left:18%;bottom:78%;transform:rotate(-45deg)}
+@media(max-width:640px){.scene-one-desk{left:7%;right:6%;bottom:12%;height:55%}.scene-one-screen b{font-size:20px}.scene-one-books i{height:8px}.scene-one-cup{width:32px;height:32px}.scene-one-plant{transform:scale(.85);transform-origin:bottom left}.scene-one-plant.plant-right{transform:scaleX(-1) scale(.8);transform-origin:bottom right}}
