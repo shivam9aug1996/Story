@@ -218,6 +218,43 @@
       50% { transform: translateY(-6px); }
     }
     .float-slow { animation: floatSlow 3.2s ease-in-out infinite; }
+
+    /* Mobile: keep the scrapbook within the viewport and page horizontally. */
+    @media (max-width: 640px) {
+      html, body { height: 100%; min-height: 0; overflow: hidden; }
+      body { height: 100dvh; min-height: 0; }
+      #embedTopSpacer { display: none; }
+      body > header { flex: 0 0 auto; }
+      body > main { min-height: 0; height: 0; flex: 1 1 auto; padding: 8px 12px 10px !important; overflow: hidden; display: flex; flex-direction: column; }
+      #viewBook { min-height: 0; height: 100%; width: 100%; display: flex; flex-direction: column; gap: 8px !important; }
+      #viewBook > .chapter-strip { flex: 0 0 auto; padding-bottom: 0; }
+      #bookWrapper { min-height: 0; flex: 1 1 auto; width: 100%; display: flex; }
+      #bookSpread { min-height: 0 !important; height: 100%; width: 100%; flex: 1; }
+      #bookSpread > .anim-next, #bookSpread > .anim-prev { min-height: 0; height: 100%; display: block; }
+      #bookSpread .mobile-photo-panel, #bookSpread .mobile-story-panel { height: 100%; min-height: 0; overflow: hidden; }
+      #bookSpread .mobile-photo-panel { display: flex; flex-direction: column; justify-content: center; padding: 14px !important; }
+      #bookSpread .mobile-photo-panel .flip-scene { width: min(100%, 310px); max-height: calc(100% - 54px); }
+      #bookSpread .mobile-photo-panel .polaroid { padding: 10px 10px 14px; }
+      #bookSpread .mobile-photo-panel .polaroid > div:first-child { height: min(34dvh, 230px); }
+      #bookSpread .mobile-photo-panel #btnUploadPhoto { margin-top: 10px; }
+      #bookSpread .mobile-story-panel { display: none; padding: 18px 20px 16px !important; }
+      #bookSpread .mobile-story-panel .mobile-story-copy { font-size: 15px; line-height: 1.65; white-space: pre-wrap; }
+      #bookSpread .mobile-story-panel .mobile-story-pages { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+      #bookSpread .mobile-story-panel .mobile-story-copy { overflow: hidden; }
+      #bookSpread .mobile-story-panel .mobile-story-nav { flex: 0 0 auto; }
+      #bookSpread .mobile-panel-active-story .mobile-photo-panel { display: none; }
+      #bookSpread .mobile-panel-active-story .mobile-story-panel { display: flex; flex-direction: column; }
+      #viewBook > .book-controls { flex: 0 0 auto; padding-top: 0; gap: 6px; }
+      #viewBook > .book-controls > div:first-child { width: 100%; }
+      #viewBook > .book-controls > div:last-child { display: none; }
+      #viewBook > .book-tip { display: none; }
+      #mobilePanelNav { display: flex; flex: 0 0 auto; justify-content: center; gap: 8px; }
+      #mobilePanelNav button { padding: 6px 16px; border-radius: 999px; border: 1px solid #dfc5b9; font-size: 12px; font-weight: 700; color: #6b464b; background: #fffaf4; }
+      #mobilePanelNav button.active { background: #c44f63; border-color: #c44f63; color: white; }
+      #bookWrapper { flex-direction: column; gap: 8px; }
+      #bookSpread:has(.mobile-panel-active-story) ~ * { display: none; }
+    }
+    @media (min-width: 641px) { #mobilePanelNav { display: none !important; } }
   </style>
 </head>
 <body class="paper-grain relative min-h-screen flex flex-col">
@@ -359,7 +396,7 @@
     <!-- ==================== VIEW 1: INTERACTIVE BOOK ==================== -->
     <section id="viewBook" class="space-y-5">
       <!-- Chapter Quick Jump Strip -->
-      <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 justify-start sm:justify-center">
+      <div class="chapter-strip flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 justify-start sm:justify-center">
         <button data-jump="0" class="chapter-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold border transition bg-[#fffaf4] border-[#dfc5b9] text-[#5c363b] hover:bg-[#f6dce0]/60">Cover</button>
         <button data-jump="1" class="chapter-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold border transition bg-[#fffaf4] border-[#dfc5b9] text-[#5c363b] hover:bg-[#f6dce0]/60">1. Hello &amp; Insta</button>
         <button data-jump="4" class="chapter-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold border transition bg-[#fffaf4] border-[#dfc5b9] text-[#5c363b] hover:bg-[#f6dce0]/60">2. First Meet &amp; Yes</button>
@@ -370,13 +407,14 @@
 
       <!-- Scrapbook Open Book Container -->
       <div id="bookWrapper" class="relative mx-auto max-w-5xl perspective-[1600px]">
+        <div id="mobilePanelNav" aria-label="Memory view"><button type="button" data-mobile-panel="photo" class="active">📷 Photo</button><button type="button" data-mobile-panel="story">📖 Story</button></div>
         <div id="bookSpread" class="relative bg-[#fffbf5] rounded-[24px] sm:rounded-[28px] border border-[#e0cbba] shadow-[0_24px_60px_rgba(70,35,40,0.14),0_6px_16px_rgba(70,35,40,0.08)] overflow-hidden min-h-[470px] sm:min-h-[520px] flex flex-col justify-between">
           <!-- Rendered dynamically by JS -->
         </div>
       </div>
 
       <!-- Book Controls Bar -->
-      <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 pt-1">
+      <div class="book-controls max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 pt-1">
         <div class="flex items-center gap-2 w-full sm:w-auto justify-between sm:justify-start">
           <button id="btnPrevPage" type="button" class="px-4 py-2 rounded-full bg-[#fffaf4] hover:bg-[#f4e4d6] disabled:opacity-40 disabled:cursor-not-allowed border border-[#dbc0b0] text-sm font-semibold text-[#4c282e] shadow-sm transition flex items-center gap-1.5">
             <span>←</span><span>Prev Page</span>
@@ -397,7 +435,7 @@
         </div>
       </div>
 
-      <p class="text-center text-[11px] sm:text-xs text-[#8a656a]">
+      <p class="book-tip text-center text-[11px] sm:text-xs text-[#8a656a]">
         Tip: Use <kbd class="px-1.5 py-0.5 rounded bg-[#f1e4d6] border border-[#dcc5b4] font-sans text-[10px]">←</kbd> <kbd class="px-1.5 py-0.5 rounded bg-[#f1e4d6] border border-[#dcc5b4] font-sans text-[10px]">→</kbd> keys or tap the Polaroid card to flip and read the back note. You can also upload your own photo on any memory!
       </p>
     </section>
@@ -1146,7 +1184,7 @@
           <div class="hidden md:block absolute inset-y-0 left-1/2 -translate-x-1/2 w-10 book-spine pointer-events-none z-10"></div>
 
           <!-- LEFT PAGE: Interactive Flippable Polaroid -->
-          <div class="p-6 sm:p-8 md:p-10 flex flex-col justify-center items-center bg-[#fcf6ee]/55 border-b md:border-b-0 md:border-r border-[#e8d7c8]/80 relative">
+          <div id="mobilePhotoPanel" class="mobile-photo-panel p-6 sm:p-8 md:p-10 flex flex-col justify-center items-center bg-[#fcf6ee]/55 border-b md:border-b-0 md:border-r border-[#e8d7c8]/80 relative">
             <div class="washi ${ch.washi} -top-2 left-10 -rotate-3"></div>
             <div class="w-full max-w-[340px] flip-scene">
               <div id="polaroidFlip" class="flip-card">
@@ -1203,7 +1241,7 @@
           </div>
 
           <!-- RIGHT PAGE: Story, Tags & Reactions -->
-          <div class="p-6 sm:p-8 md:p-10 flex flex-col justify-between bg-[#fffbf5] line-paper relative">
+          <div id="mobileStoryPanel" class="mobile-story-panel p-6 sm:p-8 md:p-10 flex flex-col justify-between bg-[#fffbf5] line-paper relative">
             <div class="washi washi-gold -top-2 right-10 rotate-3 hidden sm:block"></div>
 
             <div>
@@ -1219,9 +1257,14 @@
                 ${escapeHtml(m.title)}
               </h2>
 
-              <p class="mt-4 text-sm sm:text-[15px] text-[#4e3034] leading-7 bg-[#fffbf5]/80 rounded-xl p-1">
-                ${escapeHtml(m.story).replace(/\n/g, "<br/>")}
-              </p>
+              <div class="mobile-story-pages mt-4 bg-[#fffbf5]/80 rounded-xl p-1">
+                <p id="mobileStoryCopy" class="mobile-story-copy text-sm sm:text-[15px] text-[#4e3034] leading-7"></p>
+                <div class="mobile-story-nav hidden items-center justify-between gap-2 mt-3 pt-2 border-t border-[#ead9cb]">
+                  <button id="mobileStoryPrev" type="button" class="px-3 py-1.5 rounded-full border border-[#dfc5b9] text-xs font-semibold">← Back</button>
+                  <span id="mobileStoryPage" class="text-xs text-[#8a656a]"></span>
+                  <button id="mobileStoryNext" type="button" class="px-3 py-1.5 rounded-full bg-[#c44f63] text-white text-xs font-semibold">Next →</button>
+                </div>
+              </div>
 
               <div class="flex flex-wrap gap-2 mt-5">
                 ${(m.tags || []).map(t => `
@@ -1249,6 +1292,40 @@
           </div>
         </div>
       `;
+
+      const storyChunks = [];
+      const storyText = String(m.story || "");
+      const maxChunk = 300;
+      let remaining = storyText;
+      while (remaining.length > maxChunk) {
+        let cut = remaining.lastIndexOf(" ", maxChunk);
+        if (cut < 150) cut = maxChunk;
+        storyChunks.push(remaining.slice(0, cut).trim());
+        remaining = remaining.slice(cut).trim();
+      }
+      storyChunks.push(remaining);
+      let storyPageIndex = 0;
+      const storyCopy = document.getElementById("mobileStoryCopy");
+      const storyNav = document.querySelector(".mobile-story-nav");
+      const renderStoryChunk = () => {
+        storyCopy.textContent = storyChunks[storyPageIndex];
+        storyNav.classList.toggle("hidden", storyChunks.length <= 1);
+        storyNav.classList.toggle("flex", storyChunks.length > 1);
+        document.getElementById("mobileStoryPage").textContent = `${storyPageIndex + 1} / ${storyChunks.length}`;
+        document.getElementById("mobileStoryPrev").disabled = storyPageIndex === 0;
+        document.getElementById("mobileStoryNext").disabled = storyPageIndex === storyChunks.length - 1;
+        document.getElementById("mobileStoryNext").style.opacity = storyPageIndex === storyChunks.length - 1 ? ".4" : "1";
+      };
+      renderStoryChunk();
+      document.getElementById("mobileStoryPrev").addEventListener("click", () => { storyPageIndex = Math.max(0, storyPageIndex - 1); renderStoryChunk(); });
+      document.getElementById("mobileStoryNext").addEventListener("click", () => { storyPageIndex = Math.min(storyChunks.length - 1, storyPageIndex + 1); renderStoryChunk(); });
+
+      const setMobilePanel = (panel) => {
+        spread.classList.toggle("mobile-panel-active-story", panel === "story");
+        document.querySelectorAll("[data-mobile-panel]").forEach(button => button.classList.toggle("active", button.dataset.mobilePanel === panel));
+      };
+      document.querySelectorAll("[data-mobile-panel]").forEach(button => button.addEventListener("click", () => setMobilePanel(button.dataset.mobilePanel)));
+      setMobilePanel("photo");
 
       const flipCard = document.getElementById("polaroidFlip");
       const toggleFlip = () => {
