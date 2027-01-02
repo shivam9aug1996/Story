@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { AnimatePresence, motion, useReducedMotion, type Variants } from "framer-motion";
 import { ArrowLeft, ArrowRight, Heart, Monitor, MessageCircle, Instagram, Sparkles } from "lucide-react";
 
 const memories = [
@@ -40,7 +40,7 @@ const memories = [
   },
 ];
 
-const pageMotion = {
+const pageMotion: Variants = {
   initial: (direction: number) => ({ x: direction > 0 ? 72 : -72, opacity: 0, rotateY: direction > 0 ? -5 : 5 }),
   animate: { x: 0, opacity: 1, rotateY: 0, transition: { duration: 0.42, ease: "easeOut" } },
   exit: (direction: number) => ({ x: direction > 0 ? -54 : 54, opacity: 0, rotateY: direction > 0 ? 3 : -3, transition: { duration: 0.24, ease: "easeIn" } }),
