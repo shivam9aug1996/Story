@@ -2,40 +2,40 @@
 
 import { useState } from "react";
 import { AnimatePresence, motion, useReducedMotion, type Variants } from "framer-motion";
-import { ArrowLeft, ArrowRight, Heart, Monitor, MessageCircle, Instagram, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowRight, Heart, Monitor, MessageCircle, Instagram, Sparkles, CalendarDays, Coffee, Laptop, Mail, Smartphone, Flower2 } from "lucide-react";
 
 const memories = [
   {
     date: "07 December 2025",
-    title: "The Beginning",
-    heading: "A little step. A beautiful beginning.",
-    story: "7 December 2025 ko tumne Shaadi.com par register kiya tha. Shayad tab humein bilkul idea nahi tha ki yeh chhota sa step hamari zindagi ki itni khoobsurat kahaani ki shuruaat ban jayega.",
-    note: "Ek chhota sa step, aur zindagi ki sabse pyaari shuruaat.",
-    icon: Monitor,
+    title: "I registered on Shaadi.com",
+    heading: "The beginning of our story…",
+    story: "7 December 2025 ko maine Shaadi.com par register kiya tha. Tab nahi pata tha ki yeh chhota sa step mujhe meri zindagi ke sabse special person — tum, Gauri — tak le aayega.",
+    note: "The first step towards each other ♡",
+    icon: Laptop,
     symbol: "01",
-    artLabel: "THE FIRST STEP",
+    artLabel: "SHAADI.COM",
     accent: "rose",
   },
   {
     date: "08–09 December 2025",
-    title: "Our First Hello",
-    heading: "A hello that found its way.",
-    story: "8 December ko maine tumhe Shaadi.com par pehla “Hello” bheja tha, lekin tumhare paas premium nahi tha, isliye tum mera message dekh nahi paayi.\n\n9 December ko tumne premium liya aur mera Hello dekha. Phir shuru hui hamari pehli proper conversation, jo raat 10:30 PM se 12:50 AM tak chali. Lagbhag 2.5 ghante tak hum baatein karte rahe, aur beech-beech mein bahut saare happiness emojis bhi the. 😅",
-    note: "10:30 PM se 12:50 AM — woh 2.5 ghante kab nikal gaye pata hi nahi chala.",
-    icon: MessageCircle,
+    title: "Your Hello that I couldn’t see…",
+    heading: "A hello that waited… ♡",
+    story: "8 December ko tumne mujhe Shaadi.com par pehla “Hello” bheja tha, lekin tumhare paas premium nahi tha, isliye tum mera message dekh nahi paayi.\n\n9 December ko tumne premium liya aur mera Hello dekha. Phir hamari pehli proper conversation shuru hui — raat 10:30 PM se 12:50 AM tak. Lagbhag 2.5 ghante tak hum baatein karte rahe, aur beech-beech mein bahut saare happiness emojis bhi the. 😅",
+    note: "You sent me a hello… ♡ (but I had no idea then!)",
+    icon: Mail,
     symbol: "♡",
-    artLabel: "THE FIRST HELLO",
+    artLabel: "HELLO! ♡",
     accent: "gold",
   },
   {
     date: "10–12 December 2025",
-    title: "Instagram Connection",
-    heading: "A new way to stay connected.",
-    story: "10 December ko maine tumhe apni mummy ki Instagram ID se request bheji.\n\n11 December ko maine dobara request bheji, aur finally 12 December ko tumne request accept kar li.\n\nShaadi.com se Instagram tak, hamari baaton ka ek naya raasta khul gaya.",
-    note: "Mummy ki ID se bheji request, aur hamari baaton ka naya raasta.",
-    icon: Instagram,
+    title: "Our First Conversation",
+    heading: "And then we talked… ♡",
+    story: "9 December ki raat hamari pehli conversation hui. Woh baatein itni natural aur special lagiं ki ek simple chat hamari khoobsurat kahaani ki shuruaat ban gayi.\n\n10 December ko maine tumhe apni mummy ki Instagram ID se request bheji. 11 December ko dobara request bheji, aur finally 12 December ko tumne accept kar li.",
+    note: "The day we finally talked… ♡",
+    icon: Smartphone,
     symbol: "♡",
-    artLabel: "A NEW CONNECTION",
+    artLabel: "OUR FIRST CHAT",
     accent: "sage",
   },
 ];
@@ -67,7 +67,7 @@ export default function WireframePage() {
       <div className="story-glow story-glow-a" />
       <div className="story-glow story-glow-b" />
       <header className="story-topbar">
-        <a className="story-brand" href="/"><span>♡</span> Shivam &amp; Gauri</a>
+        <a className="story-brand" href="/"><ArrowLeft size={18}/><span>Our Love Story ♡</span></a>
         <div className="story-top-meta"><span className="story-live-dot" /> OUR LITTLE STORY</div>
       </header>
 
@@ -104,24 +104,24 @@ export default function WireframePage() {
             >
               <div className="story-paper-corner" />
               <div className="story-card-topline">
-                <span>SHIVAM <i>♡</i> GAURI</span>
+                <span>OUR LOVE STORY ♡</span>
                 <span>MEMORY {String(memoryIndex + 1).padStart(2, "0")}</span>
               </div>
 
               {!isStory ? (
                 <div className="visual-page-content">
-                  <div className="memory-tag">A MOMENT TO REMEMBER</div>
-                  <div className="illustration-frame">
+                  <div className="memory-tag">Memory {String(memoryIndex + 1).padStart(2,"0")}</div>
+                  <div className={`illustration-frame scene-${memoryIndex}`}>
                     <div className="illustration-halo" />
                     <span className="illustration-spark spark-one">✳</span>
                     <span className="illustration-spark spark-two">✧</span>
                     <span className="illustration-spark spark-three">✳</span>
-                    <div className="illustration-symbol"><Icon strokeWidth={1.15} /></div>
+                    <div className="illustration-symbol"><Icon strokeWidth={1.15} /></div>{memoryIndex===0 && <div className="illustration-props"><Coffee/><span>Shaadi.com</span></div>}{memoryIndex===1 && <div className="illustration-props envelope"><Heart fill="currentColor"/></div>}{memoryIndex===2 && <div className="illustration-props phone"><MessageCircle/><span>Hi! 👋</span><span>Hello! 😊</span></div>}
                     <div className="illustration-number">{memory.symbol}</div>
                     <span className="illustration-caption">{memory.artLabel}</span>
                   </div>
                   <h1 className="visual-title">{memory.title}<span>♡</span></h1>
-                  <p className="visual-date">{memory.date}</p>
+                  <p className="visual-date"><CalendarDays size={14}/> {memory.date}</p>
                   <p className="visual-subtitle">{memory.heading}</p>
                   <div className="visual-bottom-mark">✧ &nbsp; A PAGE FROM OUR STORY &nbsp; ✧</div>
                 </div>
@@ -148,7 +148,7 @@ export default function WireframePage() {
         </footer>
       </section>
 
-      <div className="story-bottom-hint"><Sparkles size={13} /> SWIPE LEFT TO TURN THE PAGE <span>·</span> SWIPE RIGHT TO GO BACK</div>
+      <div className="story-bottom-hint"><Sparkles size={13} /> SWIPE LEFT → NEXT <span>│</span> SWIPE RIGHT → PREVIOUS</div>
     </main>
   );
 }
