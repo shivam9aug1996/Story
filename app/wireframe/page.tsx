@@ -42,7 +42,7 @@ const memories = [
 
 const pageMotion = {
   initial: (direction: number) => ({ x: direction > 0 ? 72 : -72, opacity: 0, rotateY: direction > 0 ? -5 : 5 }),
-  animate: { x: 0, opacity: 1, rotateY: 0, transition: { duration: 0.42, ease: [0.22, 1, 0.36, 1] } },
+  animate: { x: 0, opacity: 1, rotateY: 0, transition: { duration: 0.42, ease: "easeOut" } },
   exit: (direction: number) => ({ x: direction > 0 ? -54 : 54, opacity: 0, rotateY: direction > 0 ? 3 : -3, transition: { duration: 0.24, ease: "easeIn" } }),
 };
 
